@@ -1,0 +1,16 @@
+feature
+Sharpe_Ratio
+Sortino_Ratio
+Annual_Return
+Annual_Volatility
+Max_Drawdown
+Latest_NAV
+Is_Large_Cap
+Is_Small_Cap
+Is_Hybrid
+Is_ELSS
+Return_to_Risk_Ratio
+Risk_Adjusted_Return
+Calmar_Ratio
+Information_Ratio
+Risk_Category_Encoded

@@ -1,0 +1,5 @@
+category,model,mse,r2,type,accuracy
+traditional,rf_regressor,2.683605203467595e-05,0.9999166841691117,regression,
+traditional,rf_classifier,,,classification,0.23908045977011494
+traditional,linear_regression,0.0008028820807670579,0.9407373369497749,regression,
+traditional,svr,0.003036790278288562,0.990571910318919,regression,
